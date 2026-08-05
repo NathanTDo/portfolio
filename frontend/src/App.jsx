@@ -16,11 +16,6 @@ function App() {
         <Education />
         <Skills />
       </main>
-      <footer className="border-t border-border-subtle/70 py-8">
-        <p className="mx-auto max-w-4xl px-6 text-sm text-muted">
-          Built with React, Flask, and Tailwind CSS.
-        </p>
-      </footer>
     </div>
   )
 }
