@@ -4,7 +4,7 @@ class Project(db.Model):
   id = db.Column(db.Integer, primary_key=True)
   title = db.Column(db.String(80), nullable=False)
   description = db.Column(db.String(200), nullable=False)
-  tech_stack = db.Column(db.String(80), nullable=True)
+  tech_stack = db.Column(db.String(200), nullable=True)
   github_url = db.Column(db.String(80), nullable=True)
   demo_url = db.Column(db.String(80), nullable=True)
   image_url = db.Column(db.String(80), nullable=True)
